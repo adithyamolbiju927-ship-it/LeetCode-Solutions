@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/adithyamolbiju927-ship-it/LeetCode-Solutions/tree/master/0043-multiply-strings) |
 | [0069-sqrtx](https://github.com/adithyamolbiju927-ship-it/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0202-happy-number](https://github.com/adithyamolbiju927-ship-it/LeetCode-Solutions/tree/master/0202-happy-number) |
+| [0292-nim-game](https://github.com/adithyamolbiju927-ship-it/LeetCode-Solutions/tree/master/0292-nim-game) |
 | [0367-valid-perfect-square](https://github.com/adithyamolbiju927-ship-it/LeetCode-Solutions/tree/master/0367-valid-perfect-square) |
 | [0812-largest-triangle-area](https://github.com/adithyamolbiju927-ship-it/LeetCode-Solutions/tree/master/0812-largest-triangle-area) |
 ## Recursion
@@ -158,4 +159,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/adithyamolbiju927-ship-it/LeetCode-Solutions/tree/master/0169-majority-element) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/adithyamolbiju927-ship-it/LeetCode-Solutions/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/adithyamolbiju927-ship-it/LeetCode-Solutions/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/adithyamolbiju927-ship-it/LeetCode-Solutions/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/adithyamolbiju927-ship-it/LeetCode-Solutions/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/adithyamolbiju927-ship-it/LeetCode-Solutions/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
