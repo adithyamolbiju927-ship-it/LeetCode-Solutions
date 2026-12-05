@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0292-nim-game](https://github.com/adithyamolbiju927-ship-it/LeetCode-Solutions/tree/master/0292-nim-game) |
 | [0367-valid-perfect-square](https://github.com/adithyamolbiju927-ship-it/LeetCode-Solutions/tree/master/0367-valid-perfect-square) |
 | [0812-largest-triangle-area](https://github.com/adithyamolbiju927-ship-it/LeetCode-Solutions/tree/master/0812-largest-triangle-area) |
+| [0892-surface-area-of-3d-shapes](https://github.com/adithyamolbiju927-ship-it/LeetCode-Solutions/tree/master/0892-surface-area-of-3d-shapes) |
 ## Recursion
 |  |
 | ------- |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0812-largest-triangle-area](https://github.com/adithyamolbiju927-ship-it/LeetCode-Solutions/tree/master/0812-largest-triangle-area) |
 | [0821-shortest-distance-to-a-character](https://github.com/adithyamolbiju927-ship-it/LeetCode-Solutions/tree/master/0821-shortest-distance-to-a-character) |
 | [0832-flipping-an-image](https://github.com/adithyamolbiju927-ship-it/LeetCode-Solutions/tree/master/0832-flipping-an-image) |
+| [0892-surface-area-of-3d-shapes](https://github.com/adithyamolbiju927-ship-it/LeetCode-Solutions/tree/master/0892-surface-area-of-3d-shapes) |
 ## Backtracking
 |  |
 | ------- |
@@ -132,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0733-flood-fill](https://github.com/adithyamolbiju927-ship-it/LeetCode-Solutions/tree/master/0733-flood-fill) |
 | [0832-flipping-an-image](https://github.com/adithyamolbiju927-ship-it/LeetCode-Solutions/tree/master/0832-flipping-an-image) |
+| [0892-surface-area-of-3d-shapes](https://github.com/adithyamolbiju927-ship-it/LeetCode-Solutions/tree/master/0892-surface-area-of-3d-shapes) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -140,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0812-largest-triangle-area](https://github.com/adithyamolbiju927-ship-it/LeetCode-Solutions/tree/master/0812-largest-triangle-area) |
+| [0892-surface-area-of-3d-shapes](https://github.com/adithyamolbiju927-ship-it/LeetCode-Solutions/tree/master/0892-surface-area-of-3d-shapes) |
 ## Polygons
 |  |
 | ------- |
